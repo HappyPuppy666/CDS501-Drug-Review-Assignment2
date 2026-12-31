@@ -45,5 +45,49 @@ The new target variable is named `sideEffects_3class`.
 ## 5. Feature Variables
 
 The four predictive models use the following three features:
+The four predictive models use the following three features:
 
+rating
+
+condition
+
+effectiveness
+
+The drug name (urlDrugName) is kept as an additional attribute for data visualisation and grouping. It is not used as a predictor in the four models.
+
+6. Machine Learning Models
+
+Four classification models are planned:
+
+Multinomial Logistic Regression
+
+Decision Tree
+
+Random Forest
+
+Naive Bayes
+
+7. Model Evaluation
+
+The dataset is divided into:
+
+80% Training Set
+
+20% Testing Set
+
+Stratified sampling is used to maintain the proportions of the three target classes.
+
+Model performance is evaluated using:
+
+Confusion Matrix
+
+Accuracy
+
+Precision
+
+Recall
+
+F1-score
+
+ROC-AUC
 -
