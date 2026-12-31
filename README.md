@@ -1,3 +1,4 @@
+
 # CDS501 Assignment 2 – Drug Review Dataset
 
 ## 1. Project Overview
@@ -45,49 +46,70 @@ The new target variable is named `sideEffects_3class`.
 ## 5. Feature Variables
 
 The four predictive models use the following three features:
-The four predictive models use the following three features:
 
-rating
+- `rating`
+- `condition`
+- `effectiveness`
 
-condition
+The drug name (`urlDrugName`) is kept as an additional attribute for data visualisation and grouping. It is not used as a predictor in the four models.
 
-effectiveness
-
-The drug name (urlDrugName) is kept as an additional attribute for data visualisation and grouping. It is not used as a predictor in the four models.
-
-6. Machine Learning Models
+## 6. Machine Learning Models
 
 Four classification models are planned:
 
-Multinomial Logistic Regression
+1. Multinomial Logistic Regression
+2. Decision Tree
+3. Random Forest
+4. Naive Bayes
 
-Decision Tree
-
-Random Forest
-
-Naive Bayes
-
-7. Model Evaluation
+## 7. Model Evaluation
 
 The dataset is divided into:
 
-80% Training Set
-
-20% Testing Set
+- 80% Training Set
+- 20% Testing Set
 
 Stratified sampling is used to maintain the proportions of the three target classes.
 
 Model performance is evaluated using:
 
-Confusion Matrix
+- Confusion Matrix
+- Accuracy
+- Precision
+- Recall
+- F1-score
+- ROC-AUC
 
-Accuracy
+## 8. Project Structure
 
-Precision
+```text
+CDS501-Drug-Review-Assignment2/
+│
+├── data/
+├── docs/
+├── R/
+├── outputs/
+└── README.md
+```
 
-Recall
+## 9. Team Responsibilities
 
-F1-score
+This repository supports the group's CDS501 Assignment 2 work.
 
-ROC-AUC
--
+Member B is responsible for:
+- Feature selection and data preparation
+- Target variable formulation
+- Decision Tree modelling
+- Naive Bayes modelling
+- R script documentation and organisation
+
+## 10. Tools and Technologies
+
+- R Programming Language
+- RStudio
+- GitHub
+- Machine Learning Packages in R
+
+## 11. Project Status
+
+This project is currently under development. Model results and final findings will be added after model training and evaluation.
