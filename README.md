@@ -66,8 +66,8 @@ Four classification models are planned:
 
 The dataset is divided into:
 
-- 80% Training Set
-- 20% Testing Set
+- 75% Training Set
+- 25% Testing Set
 
 Stratified sampling is used to maintain the proportions of the three target classes.
 
