@@ -1,0 +1,1037 @@
+"test_row","actual","predicted","Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects"
+1,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.339388574099739,0.646193848483726,0.0144175774165351
+2,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.466343183217057,0.52861897071742,0.00503784606552281
+3,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0375617451474005,0.461256653969756,0.501181600882844
+4,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+5,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+6,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00149062276637972,0.0324417267922918,0.966067650441329
+7,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+8,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+9,"Class 1: No Side Effects","Class 1: No Side Effects",0.783937295110209,0.214171281115254,0.0018914237745378
+10,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000512274515184509,0.0309711846077503,0.968516540877065
+11,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00840943674983295,0.217017128208485,0.774573435041682
+12,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.539445183880524,0.458612296894021,0.00194251922545548
+13,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.15033294116017,0.705505209244485,0.144161849595345
+14,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.509007259408183,0.489287054935398,0.00170568565641893
+15,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0830434568052706,0.645562832282057,0.271393710912672
+16,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0259214012900596,0.43755950530491,0.536519093405031
+17,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+18,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.378257844029045,0.612692168897789,0.00904998707316542
+19,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+20,"Class 1: No Side Effects","Class 1: No Side Effects",0.744597572203143,0.254279610353969,0.00112281744288789
+21,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0369009015889093,0.394637244208363,0.568461854202728
+22,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+23,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.360640663528863,0.632447883174246,0.00691145329689041
+24,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.222695628976356,0.649222972236828,0.128081398786816
+25,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0472417622740872,0.454898670798282,0.49785956692763
+26,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+27,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+28,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+29,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0051310569211678,0.0991492887714215,0.895719654307411
+30,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0615482301142252,0.779211726050686,0.159240043835089
+31,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.146242942878956,0.823698089733483,0.0300589673875615
+32,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+33,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+34,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+35,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+36,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+37,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.206128339036533,0.715738046020362,0.0781336149431053
+38,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+39,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.285423790529557,0.697891942737093,0.0166842667333499
+40,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+41,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.238129756880269,0.758997537060218,0.00287270605951288
+42,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+43,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.187774038448144,0.798256236704984,0.0139697248468718
+44,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+45,"Class 1: No Side Effects","Class 1: No Side Effects",0.884207157895769,0.115030932386956,0.000761909717275027
+46,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+47,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+48,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.685063227493833,0.311931557945754,0.00300521456041217
+49,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.109500104421905,0.833560919902123,0.056938975675972
+50,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.280407804650648,0.709689501320326,0.00990269402902605
+51,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.0707344104582886,0.746258692330807,0.183006897210904
+52,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0123519279481168,0.136115166159029,0.851532905892854
+53,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.464315918045623,0.526320983169061,0.00936309878531609
+54,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+55,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.0881380432321176,0.463856345056296,0.448005611711586
+56,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00142848887260304,0.0510897596908314,0.947481751436566
+57,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+58,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000270770931843675,0.0271331485339489,0.972596080534207
+59,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+60,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+61,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.141840958211571,0.840024449141552,0.0181345926468766
+62,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.453110333206804,0.543479047785986,0.00341061900720978
+63,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+64,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0370603550770898,0.272069061474708,0.690870583448202
+65,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.146242942878956,0.823698089733483,0.0300589673875615
+66,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.388669138218068,0.587797378481737,0.0235334833001952
+67,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.280407804650648,0.709689501320326,0.00990269402902605
+68,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.109500104421905,0.833560919902123,0.056938975675972
+69,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00090429305148008,0.0328688686446204,0.9662268383039
+70,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000215952437617905,0.0125413349578936,0.987242712604488
+71,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.303512430882623,0.690995382772692,0.00549218634468508
+72,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+73,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.238472287272606,0.760089293619994,0.00143841910739941
+74,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.783937295110209,0.214171281115254,0.0018914237745378
+75,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000657349558960795,0.0228582344652,0.976484415975839
+76,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.200344641802371,0.794845807817013,0.00480955038061591
+77,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.107413785166941,0.826977100400967,0.0656091144320925
+78,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0183733097261807,0.265569477830313,0.716057212443506
+79,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.375298769047634,0.614490389121094,0.0102108418312715
+80,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+81,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0370603550770898,0.272069061474708,0.690870583448202
+82,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+83,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.480755138894206,0.511521887289105,0.00772297381668819
+84,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.326443808422852,0.658711741087272,0.0148444504898768
+85,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0123519279481168,0.136115166159029,0.851532905892854
+86,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00345254568516646,0.0913622446673435,0.90518520964749
+87,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.485909613048003,0.472238214339009,0.0418521726129882
+88,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.200152113467669,0.794081972366526,0.00576591416580493
+89,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.206128339036533,0.715738046020362,0.0781336149431053
+90,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.245019530389821,0.73735282490762,0.0176276447025585
+91,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.227218789924313,0.736086113801087,0.0366950962746
+92,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.224678270158142,0.753400184371803,0.0219215454700547
+93,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+94,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0472417622740872,0.454898670798282,0.49785956692763
+95,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+96,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+97,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000685467114327246,0.0119179877767369,0.987396545108936
+98,"Class 1: No Side Effects","Class 1: No Side Effects",0.59364560027649,0.405459210617653,0.000895189105857361
+99,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.206128339036533,0.715738046020362,0.0781336149431053
+100,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+101,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.181282932103118,0.810327951288877,0.00838911660800519
+102,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.220305572526578,0.753339883675003,0.0263545437984194
+103,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.138523102417114,0.587560546758353,0.273916350824533
+104,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+105,"Class 1: No Side Effects","Class 1: No Side Effects",0.775695448235368,0.223073276449777,0.00123127531485563
+106,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+107,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.138523102417114,0.587560546758353,0.273916350824533
+108,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0813653536706102,0.579693490312648,0.338941156016742
+109,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.487538761858533,0.497804284430166,0.0146569537113008
+110,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+111,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0435439495156711,0.530856711252789,0.42559933923154
+112,"Class 1: No Side Effects","Class 1: No Side Effects",0.737741733951683,0.261269395677229,0.000988870371087511
+113,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+114,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.388669138218068,0.587797378481737,0.0235334833001952
+115,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+116,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.429775086055789,0.565328307789476,0.00489660615473586
+117,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0512769420866287,0.791182472141697,0.157540585771674
+118,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+119,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.686811908688884,0.312727789341093,0.000460301970023143
+120,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00922038377182959,0.0552797685988517,0.935499847629319
+121,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00560512465751584,0.12546777003825,0.868927105304235
+122,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+123,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+124,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.411297573593238,0.58277816594092,0.00592426046584193
+125,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+126,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.26967912886117,0.698822240148507,0.0314986309903228
+127,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.146242942878956,0.823698089733483,0.0300589673875615
+128,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.142496135595336,0.779878868645553,0.0776249957591108
+129,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.516422167649182,0.473515455541363,0.0100623768094545
+130,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.542717284597817,0.455215199661594,0.00206751574058899
+131,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00560512465751584,0.12546777003825,0.868927105304235
+132,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+133,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0823991963958315,0.729046669740294,0.188554133863874
+134,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.0877971455170764,0.822414267187262,0.0897885872956617
+135,"Class 1: No Side Effects","Class 1: No Side Effects",0.904155287091356,0.0950056834761853,0.000839029432458634
+136,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.388669138218068,0.587797378481737,0.0235334833001952
+137,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.119135867078872,0.873900121336231,0.00696401158489621
+138,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000778837589766308,0.0249446640362811,0.974276498373953
+139,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00146956590812148,0.0240905972569335,0.974439836834945
+140,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000700627452201963,0.0123896100042838,0.986909762543514
+141,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.360181661985192,0.583412841696343,0.0564054963184651
+142,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+143,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.542717284597817,0.455215199661594,0.00206751574058899
+144,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+145,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+146,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00732479635421315,0.178971709352783,0.813703494293004
+147,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.210516508731837,0.766118045927478,0.0233654453406852
+148,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+149,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+150,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+151,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00216186864080725,0.0295812048747521,0.968256926484441
+152,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+153,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+154,"Class 1: No Side Effects","Class 1: No Side Effects",0.686811908688884,0.312727789341093,0.000460301970023143
+155,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+156,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+157,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00560907713164377,0.0593736531237904,0.935017269744566
+158,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.37475769046185,0.623900157538719,0.00134215199943111
+159,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0126839460118976,0.210073667434945,0.777242386553157
+160,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0580306580708073,0.889282186966184,0.0526871549630086
+161,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.064541399232678,0.264076057881492,0.67138254288583
+162,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00142848887260304,0.0510897596908314,0.947481751436566
+163,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.15033294116017,0.705505209244485,0.144161849595345
+164,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0111318177432803,0.256492793904901,0.732375388351819
+165,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.105538750514244,0.854363212529878,0.0400980369558774
+166,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0172221697193806,0.15872924010438,0.82404859017624
+167,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.187774038448144,0.798256236704984,0.0139697248468718
+168,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.457733465825172,0.514974057804286,0.0272924763705416
+169,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000215952437617905,0.0125413349578936,0.987242712604488
+170,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.345500220421845,0.650447281748499,0.00405249782965599
+171,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.470281433474233,0.527100122748306,0.00261844377746044
+172,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.154510999350783,0.707011571877974,0.138477428771243
+173,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+174,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0815619395826346,0.737563505705536,0.180874554711829
+175,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+176,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+177,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+178,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.303512430882623,0.690995382772692,0.00549218634468508
+179,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+180,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+181,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.31520389691694,0.662768632020092,0.0220274710629678
+182,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0203246889641116,0.126855860654322,0.852819450381566
+183,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.140678782015892,0.688873178302849,0.170448039681259
+184,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0183733097261807,0.265569477830313,0.716057212443506
+185,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+186,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.0459020697256464,0.762439464378125,0.191658465896229
+187,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.119135867078872,0.873900121336231,0.00696401158489621
+188,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.415209482303754,0.579269957448387,0.00552056024785937
+189,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.636669520475903,0.362370412409145,0.000960067114952101
+190,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+191,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.43151954651238,0.558588609749138,0.00989184373848138
+192,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.230450973587796,0.762874165809981,0.00667486060222347
+193,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+194,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.187774038448144,0.798256236704984,0.0139697248468718
+195,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+196,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+197,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.100080565379065,0.684977630468454,0.214941804152482
+198,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+199,"Class 1: No Side Effects","Class 1: No Side Effects",0.565953400664382,0.42949496948812,0.00455162984749793
+200,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.442240688121622,0.553758045338318,0.0040012665400598
+201,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+202,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.107207756675144,0.858116296055483,0.0346759472693728
+203,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0562480424561689,0.871766470176315,0.0719854873675162
+204,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.453110333206804,0.543479047785986,0.00341061900720978
+205,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.386238634292902,0.611537544574544,0.00222382113255423
+206,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+207,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+208,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.113419080874702,0.874987818464186,0.011593100661112
+209,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0472417622740872,0.454898670798282,0.49785956692763
+210,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0681216274231262,0.433728157060757,0.498150215516116
+211,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+212,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000757100384452601,0.0103454692294139,0.988897430386133
+213,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000138697121904952,0.00347460636215093,0.996386696515944
+214,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.353885576470988,0.634028846095312,0.0120855774336995
+215,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.230450973587796,0.762874165809981,0.00667486060222347
+216,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0380723750931936,0.832141143638897,0.12978648126791
+217,"Class 1: No Side Effects","Class 1: No Side Effects",0.505485125458062,0.493208164822664,0.00130670971927333
+218,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+219,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+220,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.139772174707113,0.830130822551778,0.0300970027411094
+221,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.146242942878956,0.823698089733483,0.0300589673875615
+222,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+223,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+224,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.145103543238097,0.781931485802587,0.0729649709593162
+225,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+226,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.307961521886442,0.636625992809273,0.0554124853042852
+227,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.388669138218068,0.587797378481737,0.0235334833001952
+228,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+229,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.453614041816279,0.542756080575744,0.00362987760797766
+230,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.258275782515101,0.659651468008466,0.082072749476433
+231,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.37475769046185,0.623900157538719,0.00134215199943111
+232,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+233,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.388669138218068,0.587797378481737,0.0235334833001952
+234,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.487056999490355,0.508512167004918,0.0044308335047271
+235,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+236,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+237,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.181282932103118,0.810327951288877,0.00838911660800519
+238,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+239,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00188772036497165,0.092249960137688,0.90586231949734
+240,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+241,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+242,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+243,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+244,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+245,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+246,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0226993515854381,0.386983868391347,0.590316780023215
+247,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+248,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+249,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000207310982081866,0.00692467199888056,0.992868017019037
+250,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+251,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.187774038448144,0.798256236704984,0.0139697248468718
+252,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+253,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.141840958211571,0.840024449141552,0.0181345926468766
+254,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+255,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+256,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+257,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+258,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+259,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.307330049847719,0.604907688785221,0.0877622613670605
+260,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.222695628976356,0.649222972236828,0.128081398786816
+261,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00184669087702145,0.234029708223039,0.764123600899939
+262,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+263,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.027082811409608,0.342543970591587,0.630373217998805
+264,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.146242942878956,0.823698089733483,0.0300589673875615
+265,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+266,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+267,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.453110333206804,0.543479047785986,0.00341061900720978
+268,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.422480650014602,0.462445848066645,0.115073501918753
+269,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0775057587038975,0.847996841828536,0.0744973994675668
+270,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.217495272286299,0.758679943006609,0.0238247847070915
+271,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0224362699226773,0.378835122896768,0.598728607180554
+272,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+273,"Class 1: No Side Effects","Class 1: No Side Effects",0.616090649123795,0.379510667252647,0.00439868362355808
+274,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.222695628976356,0.649222972236828,0.128081398786816
+275,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.302911183388404,0.682178095603659,0.0149107210079372
+276,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+277,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.230450973587796,0.762874165809981,0.00667486060222347
+278,"Class 1: No Side Effects","Class 1: No Side Effects",0.54920766773564,0.450129789197208,0.000662543067151569
+279,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+280,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+281,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+282,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.55266850130075,0.437196318500379,0.0101351801988712
+283,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.187774038448144,0.798256236704984,0.0139697248468718
+284,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.350693961450893,0.638729444916994,0.0105765936321126
+285,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0864357836246846,0.54229006928682,0.371274147088495
+286,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.338855282592172,0.62577272546952,0.0353719919383084
+287,"Class 3: Severe + Extremely Severe Side Effects","Class 1: No Side Effects",0.444517840645886,0.343502480236754,0.21197967911736
+288,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00414720960179889,0.0841854234583715,0.91166736693983
+289,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+290,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.480755138894206,0.511521887289105,0.00772297381668819
+291,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+292,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.272360514265799,0.724335962787244,0.00330352294695633
+293,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+294,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.466995735838127,0.53159584979812,0.00140841436375315
+295,"Class 1: No Side Effects","Class 1: No Side Effects",0.623306866998288,0.374052542896778,0.00264059010493349
+296,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.470281433474233,0.527100122748306,0.00261844377746044
+297,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0527495517206698,0.255664668812863,0.691585779466467
+298,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.146242942878956,0.823698089733483,0.0300589673875615
+299,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.31520389691694,0.662768632020092,0.0220274710629678
+300,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0175414451747522,0.341307266270401,0.641151288554847
+301,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+302,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.245019530389821,0.73735282490762,0.0176276447025585
+303,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00146956590812148,0.0240905972569335,0.974439836834945
+304,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.26967912886117,0.698822240148507,0.0314986309903228
+305,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0775057587038975,0.847996841828536,0.0744973994675668
+306,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+307,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+308,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.415209482303754,0.579269957448387,0.00552056024785937
+309,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+310,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+311,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+312,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.238243824293218,0.759361107269253,0.00239506843752964
+313,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00146956590812148,0.0240905972569335,0.974439836834945
+314,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0498493531010517,0.5890283718466,0.361122275052349
+315,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00163908407633703,0.0171091388484969,0.981251777075166
+316,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+317,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+318,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+319,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+320,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.411297573593238,0.58277816594092,0.00592426046584193
+321,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0183733097261807,0.265569477830313,0.716057212443506
+322,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.320276195438065,0.673619270963831,0.00610453359810476
+323,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.121703175807888,0.768842499885863,0.109454324306249
+324,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.181282932103118,0.810327951288877,0.00838911660800519
+325,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.105538750514244,0.854363212529878,0.0400980369558774
+326,"Class 1: No Side Effects","Class 1: No Side Effects",0.737741733951683,0.261269395677229,0.000988870371087511
+327,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.187774038448144,0.798256236704984,0.0139697248468718
+328,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+329,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+330,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+331,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00146956590812148,0.0240905972569335,0.974439836834945
+332,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+333,"Class 1: No Side Effects","Class 1: No Side Effects",0.670614202756979,0.31921137421676,0.010174423026261
+334,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+335,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.220640194416906,0.755284691225421,0.0240751143576732
+336,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.15033294116017,0.705505209244485,0.144161849595345
+337,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000878199511201014,0.00949038557200176,0.989631414916797
+338,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0201871975482247,0.478689816626222,0.501122985825553
+339,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00142848887260304,0.0510897596908314,0.947481751436566
+340,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00708173556620148,0.11156771615205,0.881350548281748
+341,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.386238634292902,0.611537544574544,0.00222382113255423
+342,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+343,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.309456225653724,0.668332141043081,0.022211633303195
+344,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.365765684642115,0.596224357630563,0.0380099577273226
+345,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.140678782015892,0.688873178302849,0.170448039681259
+346,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.292512753944251,0.693305311784527,0.0141819342712213
+347,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00345254568516646,0.0913622446673435,0.90518520964749
+348,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+349,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0506806183577191,0.822435562295513,0.126883819346768
+350,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+351,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.429375303694102,0.551810909575696,0.0188137867302018
+352,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0770367075965943,0.891466147518072,0.0314971448853338
+353,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+354,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+355,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.388669138218068,0.587797378481737,0.0235334833001952
+356,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0053517411860787,0.437941145380727,0.556707113433194
+357,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00161480423822507,0.0411585311300379,0.957226664631737
+358,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0104393693304932,0.268200895077894,0.721359735591613
+359,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00423353257782405,0.106321246730782,0.889445220691394
+360,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+361,"Class 1: No Side Effects","Class 1: No Side Effects",0.673904020667451,0.324900432325231,0.00119554700731726
+362,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+363,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.19100314422798,0.397634392510335,0.411362463261685
+364,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0188224153066933,0.132731965321344,0.848445619371962
+365,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+366,"Class 1: No Side Effects","Class 1: No Side Effects",0.718386479219005,0.280375472356736,0.00123804842425959
+367,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+368,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00146956590812148,0.0240905972569335,0.974439836834945
+369,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.516422167649182,0.473515455541363,0.0100623768094545
+370,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00560907713164377,0.0593736531237904,0.935017269744566
+371,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+372,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+373,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.019980550593769,0.48670926454402,0.493310184862211
+374,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.123601527875815,0.615810384487396,0.260588087636789
+375,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+376,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.267628780860103,0.731160505025643,0.00121071411425403
+377,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.129551753689029,0.437987821430564,0.432460424880407
+378,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.138523102417114,0.587560546758353,0.273916350824533
+379,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+380,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.466995735838127,0.53159584979812,0.00140841436375315
+381,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+382,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.0661430549218088,0.516801557355536,0.417055387722655
+383,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.20376343669481,0.67365699774505,0.122579565560139
+384,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.145777579962361,0.848829085175958,0.00539333486168031
+385,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00146956590812148,0.0240905972569335,0.974439836834945
+386,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000215952437617905,0.0125413349578936,0.987242712604488
+387,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.181282932103118,0.810327951288877,0.00838911660800519
+388,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+389,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+390,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00342126911455186,0.0583868633646618,0.938191867520786
+391,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.429775086055789,0.565328307789476,0.00489660615473586
+392,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0775808795899386,0.654791978925749,0.267627141484312
+393,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.222695628976356,0.649222972236828,0.128081398786816
+394,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+395,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.548045181703568,0.447203486506021,0.00475133179041145
+396,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+397,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+398,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0823006185985654,0.35446237737744,0.563237004023995
+399,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.542717284597817,0.455215199661594,0.00206751574058899
+400,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0250324081166777,0.246826265861335,0.728141326021987
+401,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0277420524831146,0.325372121196547,0.646885826320338
+402,"Class 1: No Side Effects","Class 1: No Side Effects",0.508079718368873,0.483120436343924,0.00879984528720295
+403,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.314246432234721,0.620827207709697,0.0649263600555821
+404,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.307961521886442,0.636625992809273,0.0554124853042852
+405,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+406,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+407,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.324590347707491,0.672633666616962,0.00277598567554731
+408,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+409,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.453110333206804,0.543479047785986,0.00341061900720978
+410,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.302911183388404,0.682178095603659,0.0149107210079372
+411,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00345254568516646,0.0913622446673435,0.90518520964749
+412,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.353885576470988,0.634028846095312,0.0120855774336995
+413,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.360640663528863,0.632447883174246,0.00691145329689041
+414,"Class 1: No Side Effects","Class 1: No Side Effects",0.727701505723754,0.271101397202099,0.00119709707414629
+415,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.206128339036533,0.715738046020362,0.0781336149431053
+416,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00146956590812148,0.0240905972569335,0.974439836834945
+417,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.516422167649182,0.473515455541363,0.0100623768094545
+418,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0294424412122038,0.275646005678124,0.694911553109672
+419,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+420,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00090429305148008,0.0328688686446204,0.9662268383039
+421,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+422,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00259599053564291,0.0233626718545211,0.974041337609836
+423,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00146956590812148,0.0240905972569335,0.974439836834945
+424,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.12188933246843,0.654571408843999,0.223539258687571
+425,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+426,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.217769586806306,0.642881120706847,0.139349292486848
+427,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+428,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.327546879794652,0.668193570204431,0.00425955000091633
+429,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+430,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.151314576489189,0.603731564983592,0.244953858527218
+431,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+432,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.26967912886117,0.698822240148507,0.0314986309903228
+433,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+434,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+435,"Class 1: No Side Effects","Class 1: No Side Effects",0.661334393889412,0.33655376021538,0.00211184589520817
+436,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0527495517206698,0.255664668812863,0.691585779466467
+437,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+438,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+439,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+440,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.580043157551966,0.366933169385343,0.0530236730626907
+441,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00142848887260304,0.0510897596908314,0.947481751436566
+442,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.470281433474233,0.527100122748306,0.00261844377746044
+443,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.324590347707491,0.672633666616962,0.00277598567554731
+444,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00890184869903526,0.0753428346891796,0.915755316611785
+445,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.00685674767354203,0.505203441948988,0.48793981037747
+446,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.359921096229541,0.617284359631035,0.0227945441394241
+447,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00146956590812148,0.0240905972569335,0.974439836834945
+448,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.12188933246843,0.654571408843999,0.223539258687571
+449,"Class 1: No Side Effects","Class 1: No Side Effects",0.651576241332155,0.346131151951969,0.00229260671587592
+450,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+451,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+452,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+453,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000215952437617905,0.0125413349578936,0.987242712604488
+454,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.127244927813286,0.86542381478359,0.00733125740312467
+455,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.443720223859018,0.555610667315343,0.000669108825639709
+456,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.508079718368873,0.483120436343924,0.00879984528720295
+457,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.542717284597817,0.455215199661594,0.00206751574058899
+458,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+459,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+460,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+461,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+462,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.230450973587796,0.762874165809981,0.00667486060222347
+463,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0724121297509699,0.786210899197827,0.141376971051203
+464,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0338997265371568,0.292319999730452,0.673780273732391
+465,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.184694541848578,0.720863538108715,0.0944419200427071
+466,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.375298769047634,0.614490389121094,0.0102108418312715
+467,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+468,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.580860520583026,0.414733130258717,0.00440634915825632
+469,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+470,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+471,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0370603550770898,0.272069061474708,0.690870583448202
+472,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0872008588105139,0.439989298561323,0.472809842628163
+473,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0485117164303771,0.711875507809579,0.239612775760044
+474,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000224065832181706,0.00921147471484286,0.990564459452975
+475,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+476,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.307961521886442,0.636625992809273,0.0554124853042852
+477,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000285648525567216,0.00477066464750937,0.994943686826923
+478,"Class 1: No Side Effects","Class 1: No Side Effects",0.59364560027649,0.405459210617653,0.000895189105857361
+479,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00133475153189083,0.111293965877633,0.887371282590477
+480,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+481,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+482,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0472417622740872,0.454898670798282,0.49785956692763
+483,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.296613840304081,0.695078162434376,0.00830799726154329
+484,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+485,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.15033294116017,0.705505209244485,0.144161849595345
+486,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+487,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+488,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.206128339036533,0.715738046020362,0.0781336149431053
+489,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.057087459566163,0.551012729617308,0.391899810816529
+490,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.453110333206804,0.543479047785986,0.00341061900720978
+491,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00142848887260304,0.0510897596908314,0.947481751436566
+492,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.206128339036533,0.715738046020362,0.0781336149431053
+493,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.079710878542216,0.910614262861002,0.00967485859678181
+494,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000122967366635067,0.0256559104037998,0.974221122229565
+495,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00368140081129529,0.0323350244430722,0.963983574745633
+496,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.181282932103118,0.810327951288877,0.00838911660800519
+497,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272360514265799,0.724335962787244,0.00330352294695633
+498,"Class 1: No Side Effects","Class 1: No Side Effects",0.729861539710117,0.267664859870223,0.00247360041966019
+499,"Class 1: No Side Effects","Class 1: No Side Effects",0.884207157895769,0.115030932386956,0.000761909717275027
+500,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+501,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+502,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+503,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+504,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.305919273361155,0.673974190761637,0.0201065358772081
+505,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+506,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.0424689919831602,0.480345009751846,0.477185998264994
+507,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0144085058005565,0.0912989404559409,0.894292553743503
+508,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00146956590812148,0.0240905972569335,0.974439836834945
+509,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.373750131921437,0.623995478953112,0.00225438912545123
+510,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+511,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.37475769046185,0.623900157538719,0.00134215199943111
+512,"Class 1: No Side Effects","Class 1: No Side Effects",0.542717284597817,0.455215199661594,0.00206751574058899
+513,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.108093628275937,0.646925797348235,0.244980574375828
+514,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+515,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.338855282592172,0.62577272546952,0.0353719919383084
+516,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+517,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.661334393889412,0.33655376021538,0.00211184589520817
+518,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00142848887260304,0.0510897596908314,0.947481751436566
+519,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+520,"Class 1: No Side Effects","Class 1: No Side Effects",0.727701505723754,0.271101397202099,0.00119709707414629
+521,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.307961521886442,0.636625992809273,0.0554124853042852
+522,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000285648525567216,0.00477066464750937,0.994943686826923
+523,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+524,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+525,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+526,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00034415209874394,0.0210151845444599,0.978640663356796
+527,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0183733097261807,0.265569477830313,0.716057212443506
+528,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0203246889641116,0.126855860654322,0.852819450381566
+529,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.398805511260178,0.580538031591534,0.020656457148288
+530,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+531,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.375298769047634,0.614490389121094,0.0102108418312715
+532,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.224678270158142,0.753400184371803,0.0219215454700547
+533,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+534,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.201624845789354,0.767785040472644,0.0305901137380016
+535,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+536,"Class 1: No Side Effects","Class 1: No Side Effects",0.718386479219005,0.280375472356736,0.00123804842425959
+537,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+538,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+539,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.360640663528863,0.632447883174246,0.00691145329689041
+540,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+541,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+542,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+543,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.386238634292902,0.611537544574544,0.00222382113255423
+544,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+545,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.211590231623574,0.776041395522751,0.0123683728536757
+546,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+547,"Class 1: No Side Effects","Class 1: No Side Effects",0.718386479219005,0.280375472356736,0.00123804842425959
+548,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000275759073103747,0.00921099843714362,0.990513242489753
+549,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.300779317230186,0.681891185759243,0.0173294970105705
+550,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.0506806183577191,0.822435562295513,0.126883819346768
+551,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.12188933246843,0.654571408843999,0.223539258687571
+552,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00889952430424269,0.0704893649961147,0.920611110699643
+553,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+554,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.457733465825172,0.514974057804286,0.0272924763705416
+555,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.166670728445048,0.803269792144845,0.0300594794101068
+556,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+557,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+558,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+559,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+560,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+561,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0527495517206698,0.255664668812863,0.691585779466467
+562,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+563,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+564,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+565,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.26967912886117,0.698822240148507,0.0314986309903228
+566,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+567,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.771577452999509,0.227327486473702,0.00109506052678946
+568,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+569,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0070817846735049,0.248993441390776,0.743924773935719
+570,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+571,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+572,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+573,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.145875420525092,0.807452229723256,0.0466723497516514
+574,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000148381631564478,0.00495629377143656,0.994895324596999
+575,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000327164466635917,0.0100653174004972,0.989607518132867
+576,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+577,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.145777579962361,0.848829085175958,0.00539333486168031
+578,"Class 1: No Side Effects","Class 1: No Side Effects",0.675859000922597,0.323067497508684,0.00107350156871903
+579,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+580,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+581,"Class 1: No Side Effects","Class 1: No Side Effects",0.667614239104255,0.330389702561617,0.00199605833412835
+582,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.15033294116017,0.705505209244485,0.144161849595345
+583,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+584,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.311401734085971,0.679957565666087,0.0086407002479421
+585,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.105538750514244,0.854363212529878,0.0400980369558774
+586,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+587,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+588,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+589,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.392514408386673,0.599837531309669,0.0076480603036582
+590,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.262245451956767,0.656121047654142,0.0816335003890906
+591,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.375298769047634,0.614490389121094,0.0102108418312715
+592,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+593,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.272360514265799,0.724335962787244,0.00330352294695633
+594,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.680536778667796,0.312837477304913,0.00662574402729123
+595,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+596,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.284653670790195,0.686250531275493,0.0290957979343124
+597,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+598,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0183733097261807,0.265569477830313,0.716057212443506
+599,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+600,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+601,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0370603550770898,0.272069061474708,0.690870583448202
+602,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.220305572526578,0.753339883675003,0.0263545437984194
+603,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+604,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+605,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0699319187035736,0.449992318278734,0.480075763017692
+606,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+607,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00146956590812148,0.0240905972569335,0.974439836834945
+608,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+609,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+610,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+611,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+612,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.141840958211571,0.840024449141552,0.0181345926468766
+613,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.12188933246843,0.654571408843999,0.223539258687571
+614,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.388669138218068,0.587797378481737,0.0235334833001952
+615,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0123519279481168,0.136115166159029,0.851532905892854
+616,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.139772174707113,0.830130822551778,0.0300970027411094
+617,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.187774038448144,0.798256236704984,0.0139697248468718
+618,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000138296683125741,0.00635172022435825,0.993509983092516
+619,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.222695628976356,0.649222972236828,0.128081398786816
+620,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000869816075726319,0.0366921427650792,0.962438041159195
+621,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.187774038448144,0.798256236704984,0.0139697248468718
+622,"Class 1: No Side Effects","Class 1: No Side Effects",0.737741733951683,0.261269395677229,0.000988870371087511
+623,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+624,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.224678270158142,0.753400184371803,0.0219215454700547
+625,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00142848887260304,0.0510897596908314,0.947481751436566
+626,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+627,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00615485344328238,0.226063655180818,0.767781491375899
+628,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00345254568516646,0.0913622446673435,0.90518520964749
+629,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0370603550770898,0.272069061474708,0.690870583448202
+630,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+631,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+632,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000207790609353272,0.00462712844818718,0.99516508094246
+633,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+634,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0369009015889093,0.394637244208363,0.568461854202728
+635,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+636,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0681216274231262,0.433728157060757,0.498150215516116
+637,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000391364731726341,0.00730521947191328,0.99230341579636
+638,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.26967912886117,0.698822240148507,0.0314986309903228
+639,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+640,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.415209482303754,0.579269957448387,0.00552056024785937
+641,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.412519510105792,0.584509559378186,0.00297093051602239
+642,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00342126911455186,0.0583868633646618,0.938191867520786
+643,"Class 1: No Side Effects","Class 1: No Side Effects",0.771577452999509,0.227327486473702,0.00109506052678946
+644,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00142848887260304,0.0510897596908314,0.947481751436566
+645,"Class 1: No Side Effects","Class 1: No Side Effects",0.661334393889412,0.33655376021538,0.00211184589520817
+646,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.141840958211571,0.840024449141552,0.0181345926468766
+647,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.00946586309296833,0.523456433246549,0.467077703660483
+648,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+649,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.385107183621809,0.613731370036451,0.00116144634174022
+650,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00133475153189083,0.111293965877633,0.887371282590477
+651,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000722711601760736,0.0103458252670634,0.988931463131176
+652,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.273735549603481,0.717121000099559,0.00914345029695996
+653,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000148381631564478,0.00495629377143656,0.994895324596999
+654,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0775057587038975,0.847996841828536,0.0744973994675668
+655,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+656,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0370603550770898,0.272069061474708,0.690870583448202
+657,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.238129756880269,0.758997537060218,0.00287270605951288
+658,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0772155502520662,0.803466741615011,0.119317708132923
+659,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.323356518228675,0.671985909346137,0.00465757242518761
+660,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.680536778667796,0.312837477304913,0.00662574402729123
+661,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.37816649722542,0.619774092694984,0.00205941007959675
+662,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+663,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.146242942878956,0.823698089733483,0.0300589673875615
+664,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+665,"Class 1: No Side Effects","Class 1: No Side Effects",0.775695448235368,0.223073276449777,0.00123127531485563
+666,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.0813653536706102,0.579693490312648,0.338941156016742
+667,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.251324739550454,0.700151423317754,0.0485238371317925
+668,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+669,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+670,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+671,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0369009015889093,0.394637244208363,0.568461854202728
+672,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.383564665337818,0.608700614157162,0.00773472050502007
+673,"Class 1: No Side Effects","Class 1: No Side Effects",0.718386479219005,0.280375472356736,0.00123804842425959
+674,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+675,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.442240688121622,0.553758045338318,0.0040012665400598
+676,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.119135867078872,0.873900121336231,0.00696401158489621
+677,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.245019530389821,0.73735282490762,0.0176276447025585
+678,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000148381631564478,0.00495629377143656,0.994895324596999
+679,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.323353066461417,0.65828501898801,0.018361914550573
+680,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+681,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0705541042172954,0.914253551008259,0.0151923447744453
+682,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+683,"Class 1: No Side Effects","Class 1: No Side Effects",0.685234833968863,0.312009695952526,0.00275547007861124
+684,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0183733097261807,0.265569477830313,0.716057212443506
+685,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0211341214887054,0.344009824222986,0.634856054288308
+686,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.388669138218068,0.587797378481737,0.0235334833001952
+687,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+688,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+689,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+690,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+691,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.0857151952848935,0.679989109521486,0.23429569519362
+692,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.636669520475903,0.362370412409145,0.000960067114952101
+693,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0927066124383834,0.832254871925313,0.0750385156363038
+694,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+695,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.305919273361154,0.673974190761638,0.0201065358772081
+696,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.187774038448144,0.798256236704984,0.0139697248468718
+697,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00350526816381426,0.0228864649062819,0.973608266929904
+698,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0813653536706102,0.579693490312648,0.338941156016742
+699,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+700,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+701,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+702,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+703,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+704,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+705,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.539445183880524,0.458612296894021,0.00194251922545548
+706,"Class 1: No Side Effects","Class 1: No Side Effects",0.685063227493833,0.311931557945754,0.00300521456041217
+707,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00332847643993796,0.165199775952505,0.831471747607556
+708,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.238129756880269,0.758997537060218,0.00287270605951288
+709,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.107207756675144,0.858116296055483,0.0346759472693728
+710,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.388669138218068,0.587797378481737,0.0235334833001952
+711,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.146242942878956,0.823698089733483,0.0300589673875615
+712,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.222695628976356,0.649222972236828,0.128081398786816
+713,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.486060924607193,0.501959197525338,0.0119798778674684
+714,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.0945720873480994,0.726873081079764,0.178554831572137
+715,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+716,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.403010735616603,0.561991145748627,0.0349981186347699
+717,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.359223353336236,0.593556756511507,0.0472198901522572
+718,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.302911183388404,0.682178095603659,0.0149107210079372
+719,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.15033294116017,0.705505209244485,0.144161849595345
+720,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+721,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.14422051286136,0.828635395153845,0.0271440919847945
+722,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.216206023687284,0.765523802747285,0.018270173565431
+723,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+724,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.330400574373178,0.664029680429107,0.00556974519771449
+725,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+726,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.181282932103118,0.810327951288877,0.00838911660800519
+727,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.415343505443147,0.567518630104787,0.0171378644520658
+728,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+729,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+730,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+731,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.495805123644274,0.499770020449879,0.00442485590584746
+732,"Class 1: No Side Effects","Class 1: No Side Effects",0.744597572203143,0.254279610353969,0.00112281744288789
+733,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.118259663647036,0.557776194462268,0.323964141890697
+734,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+735,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.015166724997819,0.228367926231217,0.756465348770964
+736,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00597111877106838,0.0389065724514222,0.955122308777509
+737,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.673904020667451,0.324900432325231,0.00119554700731726
+738,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+739,"Class 1: No Side Effects","Class 1: No Side Effects",0.542717284597817,0.455215199661594,0.00206751574058899
+740,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+741,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.267628780860103,0.731160505025643,0.00121071411425403
+742,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.844205485207335,0.153757680551871,0.00203683424079459
+743,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.0241697459415498,0.602625313124683,0.373204940933767
+744,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0472417622740872,0.454898670798282,0.49785956692763
+745,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0183733097261807,0.265569477830313,0.716057212443506
+746,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.388669138218068,0.587797378481737,0.0235334833001952
+747,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0163725675498306,0.210764458049126,0.772862974401043
+748,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0422761734067787,0.329478453573025,0.628245373020197
+749,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.15033294116017,0.705505209244485,0.144161849595345
+750,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0123519279481168,0.136115166159029,0.851532905892854
+751,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+752,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.37475769046185,0.623900157538719,0.00134215199943111
+753,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+754,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00020821210742569,0.00260803938539522,0.997183748507179
+755,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00142848887260304,0.0510897596908314,0.947481751436566
+756,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+757,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.389595647630319,0.544799186051914,0.0656051663177665
+758,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.146242942878956,0.823698089733483,0.0300589673875615
+759,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.1541279154076,0.842153404471679,0.00371868012072191
+760,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.238759317911593,0.624952605130509,0.136288076957898
+761,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+762,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0775057587038975,0.847996841828536,0.0744973994675668
+763,"Class 1: No Side Effects","Class 1: No Side Effects",0.904155287091356,0.0950056834761853,0.000839029432458634
+764,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+765,"Class 1: No Side Effects","Class 1: No Side Effects",0.61913661278806,0.375884036114948,0.00497935109699263
+766,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+767,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.30146059787443,0.583712104457367,0.114827297668203
+768,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.271506424827528,0.722529400103327,0.00596417506914489
+769,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0183733097261807,0.265569477830313,0.716057212443506
+770,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+771,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0370603550770898,0.272069061474708,0.690870583448202
+772,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+773,"Class 1: No Side Effects","Class 1: No Side Effects",0.572624684522748,0.41678261434141,0.010592701135842
+774,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+775,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0919105826800341,0.893246156860644,0.0148432604593215
+776,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+777,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.685063227493833,0.311931557945754,0.00300521456041217
+778,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.145253039486527,0.823469768635039,0.0312771918784346
+779,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00163665880636073,0.0460011003170486,0.95236224087659
+780,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00345254568516646,0.0913622446673435,0.90518520964749
+781,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+782,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+783,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.109500104421905,0.833560919902123,0.056938975675972
+784,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.180226728525398,0.8171773162557,0.00259595521890188
+785,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.109500104421905,0.833560919902123,0.056938975675972
+786,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+787,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+788,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00359756549398907,0.0447411222077246,0.951661312298286
+789,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.230450973587796,0.762874165809981,0.00667486060222347
+790,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+791,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+792,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.107413785166941,0.826977100400967,0.0656091144320925
+793,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0872008588105139,0.439989298561323,0.472809842628163
+794,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.354137544609093,0.602992013429528,0.0428704419613787
+795,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.0230496826349309,0.827695464851701,0.149254852513368
+796,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00345254568516646,0.0913622446673435,0.90518520964749
+797,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00345254568516646,0.0913622446673435,0.90518520964749
+798,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.453110333206804,0.543479047785986,0.00341061900720978
+799,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.222695628976356,0.649222972236828,0.128081398786816
+800,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+801,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.359921096229541,0.617284359631035,0.0227945441394241
+802,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.545535388958847,0.443779398480546,0.0106852125606072
+803,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.186675901400867,0.798774736632811,0.0145493619663217
+804,"Class 1: No Side Effects","Class 1: No Side Effects",0.778006204075671,0.221407197895258,0.000586598029071219
+805,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+806,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0787569091179415,0.89297867995083,0.0282644109312286
+807,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.429775086055789,0.565328307789476,0.00489660615473586
+808,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+809,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000206239874469025,0.0120555653710742,0.987738194754457
+810,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.187774038448144,0.798256236704984,0.0139697248468718
+811,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.475959674986658,0.519638053572627,0.00440227144071528
+812,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+813,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+814,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0681216274231262,0.433728157060757,0.498150215516116
+815,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+816,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.425187355150677,0.560462498518574,0.014350146330749
+817,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.129625154006114,0.863819357277819,0.00655548871606769
+818,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0369009015889093,0.394637244208363,0.568461854202728
+819,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.141840958211571,0.840024449141552,0.0181345926468766
+820,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+821,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.189890933632691,0.732470464775455,0.0776386015918544
+822,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.245019530389821,0.73735282490762,0.0176276447025585
+823,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.224030615723963,0.653928351213435,0.122041033062603
+824,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.37421738036878,0.552996672634741,0.072785946996479
+825,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+826,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.509007259408183,0.489287054935398,0.00170568565641893
+827,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00393432802377796,0.0741960665200552,0.921869605456167
+828,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+829,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.335057296603233,0.660335963511108,0.00460673988565882
+830,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00146956590812148,0.0240905972569335,0.974439836834945
+831,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+832,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.495805123644274,0.499770020449879,0.00442485590584746
+833,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+834,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+835,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+836,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000207310982081866,0.00692467199888058,0.992868017019037
+837,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+838,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+839,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000534162353790835,0.022861052159429,0.97660478548678
+840,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.330400574373178,0.664029680429107,0.00556974519771449
+841,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.664624322514938,0.325015625901193,0.0103600515838691
+842,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.139772174707113,0.830130822551778,0.0300970027411094
+843,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000832262847525574,0.0226933447430078,0.976474392409467
+844,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00142848887260304,0.0510897596908314,0.947481751436566
+845,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.030735381916492,0.464528246143898,0.50473637193961
+846,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.140678782015892,0.688873178302849,0.170448039681259
+847,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+848,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+849,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0104393693304932,0.268200895077894,0.721359735591613
+850,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+851,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+852,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.021141368596461,0.38417606625148,0.594682565152059
+853,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+854,"Class 3: Severe + Extremely Severe Side Effects","Class 1: No Side Effects",0.656242578182938,0.341495519308165,0.00226190250889662
+855,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+856,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+857,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+858,"Class 1: No Side Effects","Class 1: No Side Effects",0.718386479219005,0.280375472356736,0.00123804842425959
+859,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+860,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+861,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+862,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.140678782015892,0.688873178302849,0.170448039681259
+863,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000327164466635917,0.0100653174004972,0.989607518132867
+864,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+865,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+866,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+867,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.28595389397851,0.699188102826464,0.0148580031950255
+868,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+869,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+870,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.335057296603233,0.660335963511108,0.00460673988565882
+871,"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00146956590812148,0.0240905972569335,0.974439836834945
+872,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+873,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+874,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+875,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.384660421182814,0.613019380919067,0.00232019789811956
+876,"Class 1: No Side Effects","Class 1: No Side Effects",0.661334393889412,0.33655376021538,0.00211184589520817
+877,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00142848887260304,0.0510897596908314,0.947481751436566
+878,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+879,"Class 1: No Side Effects","Class 1: No Side Effects",0.661334393889412,0.33655376021538,0.00211184589520817
+880,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+881,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+882,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0123519279481168,0.136115166159029,0.851532905892854
+883,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+884,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.54920766773564,0.450129789197208,0.000662543067151569
+885,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+886,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.486060924607193,0.501959197525338,0.0119798778674684
+887,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+888,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+889,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000935443701119558,0.0181776880484926,0.980886868250388
+890,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000346670681423738,0.00347388363565778,0.996179445682918
+891,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.323353066461417,0.65828501898801,0.018361914550573
+892,"Class 1: No Side Effects","Class 1: No Side Effects",0.710771706292621,0.265682176565275,0.023546117142104
+893,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+894,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0183733097261807,0.265569477830313,0.716057212443506
+895,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.422987586609848,0.567128659635353,0.00988375375479877
+896,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.269681868349676,0.718861767142235,0.0114563645080893
+897,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+898,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.18239106616278,0.743896839957743,0.0737120938794764
+899,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+900,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0472417622740872,0.454898670798282,0.49785956692763
+901,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+902,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.686811908688884,0.312727789341093,0.000460301970023143
+903,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+904,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.453614041816279,0.542756080575744,0.00362987760797766
+905,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.723368363321183,0.26325040270325,0.0133812339755676
+906,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.206128339036533,0.715738046020362,0.0781336149431053
+907,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.598933550962456,0.396034068976226,0.00503238006131869
+908,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.146242942878956,0.823698089733483,0.0300589673875615
+909,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+910,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.388669138218068,0.587797378481737,0.0235334833001952
+911,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+912,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+913,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.159383115722347,0.57025537511213,0.270361509165524
+914,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000215952437617905,0.0125413349578936,0.987242712604488
+915,"Class 1: No Side Effects","Class 1: No Side Effects",0.775695448235368,0.223073276449777,0.00123127531485563
+916,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.206128339036533,0.715738046020362,0.0781336149431053
+917,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00342126911455186,0.0583868633646618,0.938191867520786
+918,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.221190027814326,0.772098271470355,0.00671170071531854
+919,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+920,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.000982387767720635,0.0207204219545918,0.978297190277688
+921,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.027173555113682,0.465082754157462,0.507743690728856
+922,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.148242584826404,0.734838537160049,0.116918878013548
+923,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.469066294855931,0.505550801636977,0.0253829035070926
+924,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.129625154006114,0.863819357277819,0.00655548871606769
+925,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.136117628154057,0.832055693193547,0.0318266786523957
+926,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.141840958211571,0.840024449141552,0.0181345926468766
+927,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+928,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",5.16569236796744e-05,0.0103527729026443,0.989595570173676
+929,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.418762448861151,0.538433860743013,0.0428036903958365
+930,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+931,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+932,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.37475769046185,0.623900157538719,0.00134215199943111
+933,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.465561374371012,0.527732758583594,0.00670586704539356
+934,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.283845207478705,0.694032136972173,0.0221226555491227
+935,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+936,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0872008588105139,0.439989298561323,0.472809842628163
+937,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+938,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+939,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+940,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.262887787891084,0.735128810765609,0.00198340134330734
+941,"Class 1: No Side Effects","Class 1: No Side Effects",0.616090649123795,0.379510667252647,0.00439868362355808
+942,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+943,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.0813653536706102,0.579693490312648,0.338941156016742
+944,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.222695628976356,0.649222972236828,0.128081398786816
+945,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+946,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.477844411917789,0.489900925984271,0.0322546620979402
+947,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+948,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.275919408779301,0.712133410388578,0.0119471808321207
+949,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.267628780860103,0.731160505025643,0.00121071411425403
+950,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+951,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.15033294116017,0.705505209244485,0.144161849595345
+952,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00345254568516646,0.0913622446673435,0.90518520964749
+953,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+954,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+955,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.35199431998729,0.625282098431636,0.0227235815810741
+956,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+957,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.15033294116017,0.705505209244485,0.144161849595345
+958,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0195898550943917,0.267177954475737,0.713232190429871
+959,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+960,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.093603063312514,0.619484449386521,0.286912487300965
+961,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+962,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.341958296758377,0.619059241730687,0.038982461510936
+963,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0470180169247508,0.880855242070399,0.0721267410048506
+964,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+965,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+966,"Class 1: No Side Effects","Class 1: No Side Effects",0.686811908688884,0.312727789341093,0.000460301970023143
+967,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.15033294116017,0.705505209244485,0.144161849595345
+968,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.280407804650648,0.709689501320326,0.00990269402902605
+969,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+970,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+971,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+972,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00181870379522001,0.0303744816568485,0.967806814547931
+973,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.480755138894206,0.511521887289105,0.00772297381668819
+974,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.24273074690671,0.72425853568317,0.0330107174101198
+975,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0775057587038975,0.847996841828536,0.0744973994675668
+976,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.422987586609848,0.567128659635353,0.00988375375479877
+977,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+978,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+979,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+980,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.398253104067978,0.594588447811019,0.00715844812100264
+981,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+982,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.105913286195016,0.380850721935833,0.513235991869151
+983,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+984,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.224473102554548,0.727191328530921,0.0483355689145313
+985,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+986,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00146956590812148,0.0240905972569335,0.974439836834945
+987,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.187774038448144,0.798256236704984,0.0139697248468718
+988,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.564940593684707,0.426922097856417,0.00813730845887638
+989,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.206128339036533,0.715738046020362,0.0781336149431053
+990,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00342126911455186,0.0583868633646618,0.938191867520786
+991,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+992,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00708173556620148,0.11156771615205,0.881350548281748
+993,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.453110333206804,0.543479047785986,0.00341061900720978
+994,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.271506424827528,0.722529400103327,0.00596417506914489
+995,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.37475769046185,0.623900157538719,0.00134215199943111
+996,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.107413785166941,0.826977100400967,0.0656091144320925
+997,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.234701262325476,0.62814169291379,0.137157044760734
+998,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00234264812930701,0.0679853043102973,0.929672047560396
+999,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.107413785166941,0.826977100400967,0.0656091144320925
+1000,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.453110333206804,0.543479047785986,0.00341061900720978
+1001,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+1002,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00708173556620148,0.11156771615205,0.881350548281748
+1003,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+1004,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.657809383370863,0.321682973700008,0.0205076429291287
+1005,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0438152734130559,0.394714624659799,0.561470101927145
+1006,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0003491365755739,0.00914458374241642,0.99050627968201
+1007,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00766611329018565,0.32320387590848,0.669130010801334
+1008,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.0772155502520662,0.803466741615011,0.119317708132923
+1009,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.105538750514244,0.854363212529878,0.0400980369558774
+1010,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.296613840304081,0.695078162434376,0.00830799726154329
+1011,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00708173556620148,0.11156771615205,0.881350548281748
+1012,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+1013,"Class 1: No Side Effects","Class 1: No Side Effects",0.772726784461456,0.218007727472507,0.00926548806603681
+1014,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+1015,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+1016,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+1017,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.324590347707491,0.672633666616962,0.00277598567554731
+1018,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+1019,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00531457960589269,0.0538053924026532,0.940880027991454
+1020,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.462240225743462,0.527629363402972,0.0101304108535654
+1021,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.00342126911455186,0.0583868633646618,0.938191867520786
+1022,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.210263077844206,0.72188624390609,0.0678506782497038
+1023,"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0472417622740872,0.454898670798282,0.49785956692763
+1024,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.15033294116017,0.705505209244485,0.144161849595345
+1025,"Class 1: No Side Effects","Class 1: No Side Effects",0.582187807830509,0.415732000725957,0.00208019144353318
+1026,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+1027,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+1028,"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",0.238243824293218,0.759361107269253,0.00239506843752964
+1029,"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",0.565953400664382,0.42949496948812,0.00455162984749793
+1030,"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",0.0872008588105139,0.439989298561323,0.472809842628163
+1031,"Class 1: No Side Effects","Class 1: No Side Effects",0.527041701738237,0.468461373204315,0.00449692505744849
+1032,"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",0.272642845780388,0.692580379276043,0.0347767749435686
+1033,"Class 1: No Side Effects","Class 1: No Side Effects",0.775695448235368,0.223073276449777,0.00123127531485563
+1034,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591
+1035,"Class 1: No Side Effects","Class 1: No Side Effects",0.718386479219005,0.280375472356736,0.00123804842425959
+1036,"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",0.337442576436698,0.646978112702343,0.0155793108609591

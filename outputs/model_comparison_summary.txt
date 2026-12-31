@@ -1,0 +1,78 @@
+Member B model evaluation comparison
+Source: saved test predictions; no models retrained and no split created.
+Test rows: 1036 
+
+Summary metrics:
+         model test_rows  accuracy
+ Decision Tree      1036 0.6891892
+   Naive Bayes      1036 0.6515444
+ macro_precision macro_recall  macro_f1
+       0.6780087    0.6592797 0.6668310
+       0.6306146    0.6425210 0.6350307
+ macro_specificity
+         0.8132854
+         0.8005189
+
+Per-class metrics:
+         model
+ Decision Tree
+ Decision Tree
+ Decision Tree
+   Naive Bayes
+   Naive Bayes
+   Naive Bayes
+                                           class
+                        Class 1: No Side Effects
+           Class 2: Mild + Moderate Side Effects
+ Class 3: Severe + Extremely Severe Side Effects
+                        Class 1: No Side Effects
+           Class 2: Mild + Moderate Side Effects
+ Class 3: Severe + Extremely Severe Side Effects
+ support precision    recall specificity
+     268 0.6238938 0.5261194   0.8893229
+     566 0.7096248 0.7685512   0.6212766
+     202 0.7005076 0.6831683   0.9292566
+     268 0.5853659 0.5373134   0.8671875
+     566 0.6996403 0.6872792   0.6446809
+     202 0.6068376 0.7029703   0.8896882
+        f1
+ 0.5708502
+ 0.7379135
+ 0.6917293
+ 0.5603113
+ 0.6934046
+ 0.6513761
+
+Decision Tree confusion matrix (rows = actual, columns = predicted):
+                                                 Predicted
+Actual                                            Class 1: No Side Effects
+  Class 1: No Side Effects                                             141
+  Class 2: Mild + Moderate Side Effects                                 83
+  Class 3: Severe + Extremely Severe Side Effects                        2
+                                                 Predicted
+Actual                                            Class 2: Mild + Moderate Side Effects
+  Class 1: No Side Effects                                                          116
+  Class 2: Mild + Moderate Side Effects                                             435
+  Class 3: Severe + Extremely Severe Side Effects                                    62
+                                                 Predicted
+Actual                                            Class 3: Severe + Extremely Severe Side Effects
+  Class 1: No Side Effects                                                                     11
+  Class 2: Mild + Moderate Side Effects                                                        48
+  Class 3: Severe + Extremely Severe Side Effects                                             138
+
+Naive Bayes confusion matrix (rows = actual, columns = predicted):
+                                                 Predicted
+Actual                                            Class 1: No Side Effects
+  Class 1: No Side Effects                                             144
+  Class 2: Mild + Moderate Side Effects                                100
+  Class 3: Severe + Extremely Severe Side Effects                        2
+                                                 Predicted
+Actual                                            Class 2: Mild + Moderate Side Effects
+  Class 1: No Side Effects                                                          109
+  Class 2: Mild + Moderate Side Effects                                             389
+  Class 3: Severe + Extremely Severe Side Effects                                    58
+                                                 Predicted
+Actual                                            Class 3: Severe + Extremely Severe Side Effects
+  Class 1: No Side Effects                                                                     15
+  Class 2: Mild + Moderate Side Effects                                                        77
+  Class 3: Severe + Extremely Severe Side Effects                                             142

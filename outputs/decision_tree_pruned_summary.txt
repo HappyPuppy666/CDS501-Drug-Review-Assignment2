@@ -1,0 +1,10 @@
+n= 3107 
+
+node), split, n, loss, yval, (yprob)
+      * denotes terminal node
+
+1) root 3107 1474 Class 2: Mild + Moderate Side Effects (0.29932411 0.52558738 0.17508851)  
+  2) rating>=3.5 2553 1052 Class 2: Mild + Moderate Side Effects (0.34704269 0.58793576 0.06502154)  
+    4) rating>=9.5 742  282 Class 1: No Side Effects (0.61994609 0.36253369 0.01752022) *
+    5) rating< 9.5 1811  579 Class 2: Mild + Moderate Side Effects (0.23522916 0.68028713 0.08448371) *
+  3) rating< 3.5 554  176 Class 3: Severe + Extremely Severe Side Effects (0.07942238 0.23826715 0.68231047) *

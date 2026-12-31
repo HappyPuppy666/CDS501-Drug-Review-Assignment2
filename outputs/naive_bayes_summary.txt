@@ -1,0 +1,53 @@
+Mixed-feature Naive Bayes
+Target: sideEffects_3class
+Predictors: rating (Gaussian), condition and effectiveness (categorical)
+Categorical smoothing: Laplace alpha = 1 
+Training rows: 3107  Testing rows: 1036 
+
+Class priors:
+
+                       Class 1: No Side Effects 
+                                      0.2993241 
+          Class 2: Mild + Moderate Side Effects 
+                                      0.5255874 
+Class 3: Severe + Extremely Severe Side Effects 
+                                      0.1750885 
+
+Test confusion matrix (rows = actual, columns = predicted):
+                                                 Predicted
+Actual                                            Class 1: No Side Effects
+  Class 1: No Side Effects                                             144
+  Class 2: Mild + Moderate Side Effects                                100
+  Class 3: Severe + Extremely Severe Side Effects                        2
+                                                 Predicted
+Actual                                            Class 2: Mild + Moderate Side Effects
+  Class 1: No Side Effects                                                          109
+  Class 2: Mild + Moderate Side Effects                                             389
+  Class 3: Severe + Extremely Severe Side Effects                                    58
+                                                 Predicted
+Actual                                            Class 3: Severe + Extremely Severe Side Effects
+  Class 1: No Side Effects                                                                     15
+  Class 2: Mild + Moderate Side Effects                                                        77
+  Class 3: Severe + Extremely Severe Side Effects                                             142
+
+Overall test metrics:
+            metric     value
+          accuracy 0.6515444
+   macro_precision 0.6306146
+      macro_recall 0.6425210
+ macro_specificity 0.8005189
+          macro_f1 0.6350307
+
+Per-class test metrics:
+                                           class
+                        Class 1: No Side Effects
+           Class 2: Mild + Moderate Side Effects
+ Class 3: Severe + Extremely Severe Side Effects
+ support precision    recall specificity
+     268 0.5853659 0.5373134   0.8671875
+     566 0.6996403 0.6872792   0.6446809
+     202 0.6068376 0.7029703   0.8896882
+        f1
+ 0.5603113
+ 0.6934046
+ 0.6513761

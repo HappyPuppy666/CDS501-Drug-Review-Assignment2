@@ -1,0 +1,2 @@
+"rule","min_xerror","xstd_at_minimum","one_se_threshold","selected_cp","selected_nsplit","min_xerror_cp","min_xerror_nsplit"
+"one-standard-error rule using 10-fold training CV xerror",0.692672998643148,0.0177624109208561,0.710435409564004,0.00440976933514247,2,0.00101763907734057,16
