@@ -1,3 +1,0 @@
-Hi everyone,
-
-I have prepared the Member B submission package in `Member_B_Submission/`. It includes the fixed-split Decision Tree and Naive Bayes predictions, saved model and parameter summaries, the four R scripts, and evaluation tables. Both prediction files contain the same 1,036 test records with aligned record IDs and class probabilities. The Decision Tree and Naive Bayes were evaluated on the same existing 75/25 split. Please share the split manifest when available so I can check it against these test records.
