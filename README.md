@@ -1,115 +1,53 @@
+# Member B Submission — Drug Review Models
 
-# CDS501 Assignment 2 – Drug Review Dataset
+## Project and research question
 
-## 1. Project Overview
+This package contains Member B's completed data preparation, Decision Tree, Naive Bayes, and evaluation work for CDS501 Assignment 2. The modelling question is:
 
-This project focuses on analysing patient reviews of medications and predicting reported side effects using machine learning models.
+> Can patient-reported severe side effects be predicted using medication ratings, perceived treatment effectiveness, and medical conditions?
 
-The dataset contains patient ratings, perceived drug effectiveness, medical conditions, drug names, and reported side effects.
+The source dataset is `data/Druglib_Reviews.xlsx`. Its existing `original_split` assignments are preserved: 3,107 training rows (about 75%) and 1,036 testing rows (about 25%). The scripts do not create another train/test split.
 
-**Course:** CDS501 – Principles & Practices of Data Science & Analytics
+## Target and predictors
 
-**Institution:** Universiti Sains Malaysia (USM)
-
-**Client:** Penang Pharmacy
-
-## 2. Research Question
-
-Can patient-reported severe side effects be predicted using medication ratings, perceived treatment effectiveness, and medical conditions?
-
-## 3. Dataset
-
-**Dataset:** Drug Review Dataset
-
-The dataset contains 4,143 records and 10 variables.
-
-The main variables used in this project are:
-
-| Variable | Description | Role |
-|---|---|---|
-| rating | Patient medication rating | Feature |
-| condition | Patient's medical condition | Feature |
-| effectiveness | Perceived drug effectiveness | Feature |
-| sideEffects | Reported side effects | Original target |
-| urlDrugName | Drug name | Additional attribute |
-
-## 4. Target Variable
-
-The original `sideEffects` variable is grouped into three classes:
+The target is `sideEffects_3class`, derived from the source `sideEffects` labels:
 
 - Class 1: No Side Effects
 - Class 2: Mild + Moderate Side Effects
 - Class 3: Severe + Extremely Severe Side Effects
 
-The new target variable is named `sideEffects_3class`.
+The only predictors are `rating`, `condition`, and `effectiveness`. `urlDrugName` and `record_id` are not model predictors. The visualisation sidecar retains record IDs separately so saved test predictions can be aligned to source rows.
 
-## 5. Feature Variables
+## Model methods and results
 
-The four predictive models use the following three features:
+Both models use the same prepared 75/25 train/test rows and the same three-class target.
 
-- `rating`
-- `condition`
-- `effectiveness`
+- **Decision Tree:** `rpart` classification tree using Gini splitting. Condition is grouped using the nine most common non-`__OTHER__` training conditions plus `__OTHER__`; the mapping is based on training rows. Pruning uses the one-standard-error rule on 10-fold training cross-validation. The selected CP is `0.00440976933514247`, with 2 splits.
+- **Naive Bayes:** mixed-feature base R implementation. `rating` uses a Gaussian likelihood; `condition` and `effectiveness` use categorical likelihoods with Laplace alpha 1. Parameters are saved from training data.
 
-The drug name (`urlDrugName`) is kept as an additional attribute for data visualisation and grouping. It is not used as a predictor in the four models.
+Evaluation on the shared 1,036-row test set:
 
-## 6. Machine Learning Models
+| Model | Accuracy | Macro Precision | Macro Recall | Macro F1 | Macro Specificity |
+|---|---:|---:|---:|---:|---:|
+| Decision Tree | 68.92% | 67.80% | 65.93% | 66.68% | 81.33% |
+| Naive Bayes | 65.15% | 63.06% | 64.25% | 63.50% | 80.05% |
 
-Four classification models are planned:
+## Files
 
-1. Multinomial Logistic Regression
-2. Decision Tree
-3. Random Forest
-4. Naive Bayes
+- `data/Druglib_Reviews.xlsx` — copied source workbook.
+- `R/01_modeling_prep.R` — validates the workbook and prepares target, predictors, and fixed split outputs.
+- `R/02_train_models.R` — Decision Tree fit, pruning, and test evaluation.
+- `R/02_train_naive_bayes.R` — Naive Bayes fit and test evaluation.
+- `R/03_evaluation.R` — shared metric recalculation and model comparison from saved predictions.
+- `R/README.md` — script order and package requirements.
+- `outputs/modeling_train.*`, `outputs/modeling_test.*`, and `outputs/visualization_attributes.*` — prepared split and non-predictor ID sidecar.
+- `outputs/decision_tree_predictions.csv` and `outputs/naive_bayes_predictions.csv` — 1,036 test predictions, actual labels, and three class probabilities with aligned record IDs.
+- `outputs/decision_tree_model_summary.txt`, `decision_tree_cp_table.csv`, and `decision_tree_pruning_summary.csv` — selected tree, pruning decision, and aggregate 10-fold CV CP results. Fold-by-fold results were not saved.
+- `outputs/decision_tree_pruned.rds` and `decision_tree_unpruned.rds` — saved tree objects.
+- `outputs/naive_bayes_parameters_summary.txt`, `naive_bayes_class_priors.csv`, `naive_bayes_rating_gaussian_parameters.csv`, `naive_bayes_condition_likelihoods.csv`, and `naive_bayes_effectiveness_likelihoods.csv` — fitted Naive Bayes parameters extracted from the saved model object.
+- `outputs/naive_bayes_model.rds` — saved Naive Bayes parameter object.
+- `outputs/model_comparison_*.csv` and `model_comparison_summary.txt` — shared overall and per-class evaluation outputs and confusion matrices.
+- Other `decision_tree_*` and `naive_bayes_*` output files — saved per-model predictions, metrics, confusion matrices, and summaries.
+- `outputs/member_b_r_scripts.txt` — exact four R script paths used.
 
-## 7. Model Evaluation
-
-The dataset is divided into:
-
-- 75% Training Set
-- 25% Testing Set
-
-Stratified sampling is used to maintain the proportions of the three target classes.
-
-Model performance is evaluated using:
-
-- Confusion Matrix
-- Accuracy
-- Precision
-- Recall
-- F1-score
-- ROC-AUC
-
-## 8. Project Structure
-
-```text
-CDS501-Drug-Review-Assignment2/
-│
-├── data/
-├── docs/
-├── R/
-├── outputs/
-└── README.md
-```
-
-## 9. Team Responsibilities
-
-This repository supports the group's CDS501 Assignment 2 work.
-
-Member B is responsible for:
-- Feature selection and data preparation
-- Target variable formulation
-- Decision Tree modelling
-- Naive Bayes modelling
-- R script documentation and organisation
-
-## 10. Tools and Technologies
-
-- R Programming Language
-- RStudio
-- GitHub
-- Machine Learning Packages in R
-
-## 11. Project Status
-
-This project is currently under development. Model results and final findings will be added after model training and evaluation.
+To run the scripts in RStudio from this folder, use the order and commands in `R/README.md`. Data preparation requires `readxl`; the Decision Tree requires `rpart`. The Naive Bayes and evaluation scripts use base R.
