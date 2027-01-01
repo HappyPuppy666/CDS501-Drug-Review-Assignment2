@@ -1,0 +1,2 @@
+"model","accuracy","macro_precision","macro_recall","macro_specificity","macro_f1","severe_recall","severe_precision","severe_f1","macro_ovr_auc"
+"Random Forest",0.647683397683398,0.648035963065665,0.616272401433692,0.789554552184087,0.629398823331545,0.602150537634409,0.70440251572327,0.649275362318841,0.789149617035415
