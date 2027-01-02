@@ -1,0 +1,10 @@
+"Prediction","Reference","Freq"
+"Class 1","Class 1",148
+"Class 2","Class 1",141
+"Class 3","Class 1",10
+"Class 1","Class 2",78
+"Class 2","Class 2",441
+"Class 3","Class 2",30
+"Class 1","Class 3",5
+"Class 2","Class 3",52
+"Class 3","Class 3",129
