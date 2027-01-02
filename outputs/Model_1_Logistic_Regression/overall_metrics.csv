@@ -1,0 +1,8 @@
+"Metric","Value"
+"Accuracy",0.694390715667311
+"Kappa",0.473492032543382
+"AccuracyLower",0.665304111302946
+"AccuracyUpper",0.722365990977392
+"AccuracyNull",0.530947775628627
+"AccuracyPValue",6.85431570230153e-27
+"McnemarPValue",1.10616983966062e-05
