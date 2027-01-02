@@ -4,7 +4,6 @@
 # ============================================================
 
 library(caret)
-library(nnet)
 library(dplyr)
 
 # 1. Load trained model and test data
@@ -35,7 +34,10 @@ predicted_probability <- predict(
 # 3. Generate confusion matrix
 
 cm <- confusionMatrix(
-  data = predicted_class,
+  data = factor(
+    predicted_class,
+    levels = levels(test_data$sideEffects_3class)
+  ),
   reference = test_data$sideEffects_3class
 )
 
@@ -49,10 +51,7 @@ overall_metrics <- cm$overall
 cat("\nOVERALL PERFORMANCE\n")
 
 print(
-  overall_metrics[c(
-    "Accuracy",
-    "Kappa"
-  )]
+  overall_metrics[c("Accuracy", "Kappa")]
 )
 
 # 5. Extract class-wise performance
@@ -92,7 +91,7 @@ macro_metrics <- data.frame(
 cat("\nMACRO-AVERAGE METRICS\n")
 print(macro_metrics)
 
-# 7. Save confusion matrix
+# 7. Save evaluation results
 
 output_folder <- "outputs/Model_1_Logistic_Regression"
 
@@ -102,15 +101,11 @@ write.csv(
   row.names = FALSE
 )
 
-# 8. Save class-wise metrics
-
 write.csv(
   class_metrics,
   file.path(output_folder, "class_metrics.csv"),
   row.names = FALSE
 )
-
-# 9. Save overall metrics
 
 write.csv(
   data.frame(
@@ -121,7 +116,11 @@ write.csv(
   row.names = FALSE
 )
 
-# 10. Save predictions and probabilities
+write.csv(
+  macro_metrics,
+  file.path(output_folder, "macro_metrics.csv"),
+  row.names = FALSE
+)
 
 prediction_results <- data.frame(
   Actual = test_data$sideEffects_3class,
