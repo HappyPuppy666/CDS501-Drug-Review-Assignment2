@@ -24,7 +24,20 @@ prepared <- readRDS(
 
 test_data <- prepared$test
 
-# 3. Generate predicted probabilities
+# 3. Define class labels
+
+class_levels <- c(
+  "Class 1: No Side Effects",
+  "Class 2: Mild + Moderate Side Effects",
+  "Class 3: Severe + Extremely Severe Side Effects"
+)
+
+actual <- factor(
+  test_data$sideEffects_3class,
+  levels = class_levels
+)
+
+# 4. Generate predicted probabilities
 
 probabilities <- predict(
   model_1,
@@ -32,35 +45,33 @@ probabilities <- predict(
   type = "prob"
 )
 
-actual <- test_data$sideEffects_3class
-
-# 4. Calculate One-vs-Rest ROC curves
+# 5. Calculate One-vs-Rest ROC curves
 
 roc_class1 <- roc(
-  response = as.integer(actual == "Class 1"),
-  predictor = probabilities[, "Class 1"],
+  response = as.integer(actual == class_levels[1]),
+  predictor = probabilities[, class_levels[1]],
   levels = c(0, 1),
   direction = "<",
   quiet = TRUE
 )
 
 roc_class2 <- roc(
-  response = as.integer(actual == "Class 2"),
-  predictor = probabilities[, "Class 2"],
+  response = as.integer(actual == class_levels[2]),
+  predictor = probabilities[, class_levels[2]],
   levels = c(0, 1),
   direction = "<",
   quiet = TRUE
 )
 
 roc_class3 <- roc(
-  response = as.integer(actual == "Class 3"),
-  predictor = probabilities[, "Class 3"],
+  response = as.integer(actual == class_levels[3]),
+  predictor = probabilities[, class_levels[3]],
   levels = c(0, 1),
   direction = "<",
   quiet = TRUE
 )
 
-# 5. Calculate AUC
+# 6. Calculate AUC
 
 auc_class1 <- as.numeric(auc(roc_class1))
 auc_class2 <- as.numeric(auc(roc_class2))
@@ -70,11 +81,13 @@ macro_auc <- mean(
   c(auc_class1, auc_class2, auc_class3)
 )
 
-# 6. Display AUC results
+# 7. Display AUC results
 
 auc_results <- data.frame(
-  Class = c("Class 1", "Class 2", "Class 3",
-            "Macro Average"),
+  Class = c(
+    class_levels,
+    "Macro Average"
+  ),
   AUC = c(
     auc_class1,
     auc_class2,
@@ -86,7 +99,7 @@ auc_results <- data.frame(
 cat("\nMODEL 1 AUC RESULTS\n")
 print(auc_results)
 
-# 7. Plot comparative ROC curves
+# 8. Plot ROC curves
 
 output_folder <- "outputs/Model_1_Logistic_Regression"
 
@@ -138,7 +151,7 @@ legend(
 
 dev.off()
 
-# 8. Save AUC results
+# 9. Save AUC results
 
 write.csv(
   auc_results,

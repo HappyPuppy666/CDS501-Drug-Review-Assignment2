@@ -1,5 +1,5 @@
 "Class","AUC"
-"Class 1",0.793483948763452
-"Class 2",0.749567160535557
-"Class 3",0.909943066544938
-"Macro Average",0.817664725281316
+"Class 1: No Side Effects",0.812368819962687
+"Class 2: Mild + Moderate Side Effects",0.746693857604691
+"Class 3: Severe + Extremely Severe Side Effects",0.907486881781703
+"Macro Average",0.822183186449694

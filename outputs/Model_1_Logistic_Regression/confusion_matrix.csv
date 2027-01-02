@@ -1,10 +1,10 @@
 "Prediction","Reference","Freq"
-"Class 1","Class 1",148
-"Class 2","Class 1",141
-"Class 3","Class 1",10
-"Class 1","Class 2",78
-"Class 2","Class 2",441
-"Class 3","Class 2",30
-"Class 1","Class 3",5
-"Class 2","Class 3",52
-"Class 3","Class 3",129
+"Class 1: No Side Effects","Class 1: No Side Effects",139
+"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",119
+"Class 3: Severe + Extremely Severe Side Effects","Class 1: No Side Effects",10
+"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",86
+"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",433
+"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",47
+"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",2
+"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",64
+"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",136
