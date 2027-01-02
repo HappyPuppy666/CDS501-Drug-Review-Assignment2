@@ -1,5 +1,5 @@
-"model","status"
-"Decision Tree","Available"
-"Naive Bayes","Available"
-"Random Forest","Available"
-"Logistic Regression","Pending predictions"
+model,status
+Logistic Regression,Available (shared prepared rows and actual order verified; no ID in predictions)
+Decision Tree,Available
+Naive Bayes,Available
+Random Forest,Available (record IDs verified)

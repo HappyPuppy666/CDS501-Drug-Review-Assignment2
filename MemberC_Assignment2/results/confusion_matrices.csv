@@ -1,28 +1,37 @@
-"Actual","Predicted","count","model"
-"Class 1: No Side Effects","Class 1: No Side Effects",141,"Decision Tree"
-"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",83,"Decision Tree"
-"Class 3: Severe + Extremely Severe Side Effects","Class 1: No Side Effects",2,"Decision Tree"
-"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",116,"Decision Tree"
-"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",435,"Decision Tree"
-"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",62,"Decision Tree"
-"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",11,"Decision Tree"
-"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",48,"Decision Tree"
-"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",138,"Decision Tree"
-"Class 1: No Side Effects","Class 1: No Side Effects",144,"Naive Bayes"
-"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",100,"Naive Bayes"
-"Class 3: Severe + Extremely Severe Side Effects","Class 1: No Side Effects",2,"Naive Bayes"
-"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",109,"Naive Bayes"
-"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",389,"Naive Bayes"
-"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",58,"Naive Bayes"
-"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",15,"Naive Bayes"
-"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",77,"Naive Bayes"
-"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",142,"Naive Bayes"
-"Class 1: No Side Effects","Class 1: No Side Effects",141,"Random Forest"
-"Class 2: Mild + Moderate Side Effects","Class 1: No Side Effects",81,"Random Forest"
-"Class 3: Severe + Extremely Severe Side Effects","Class 1: No Side Effects",3,"Random Forest"
-"Class 1: No Side Effects","Class 2: Mild + Moderate Side Effects",119,"Random Forest"
-"Class 2: Mild + Moderate Side Effects","Class 2: Mild + Moderate Side Effects",447,"Random Forest"
-"Class 3: Severe + Extremely Severe Side Effects","Class 2: Mild + Moderate Side Effects",70,"Random Forest"
-"Class 1: No Side Effects","Class 3: Severe + Extremely Severe Side Effects",8,"Random Forest"
-"Class 2: Mild + Moderate Side Effects","Class 3: Severe + Extremely Severe Side Effects",38,"Random Forest"
-"Class 3: Severe + Extremely Severe Side Effects","Class 3: Severe + Extremely Severe Side Effects",129,"Random Forest"
+Actual,Predicted,count,model
+Class 1: No Side Effects,Class 1: No Side Effects,139,Logistic Regression
+Class 1: No Side Effects,Class 2: Mild + Moderate Side Effects,119,Logistic Regression
+Class 1: No Side Effects,Class 3: Severe + Extremely Severe Side Effects,10,Logistic Regression
+Class 2: Mild + Moderate Side Effects,Class 1: No Side Effects,86,Logistic Regression
+Class 2: Mild + Moderate Side Effects,Class 2: Mild + Moderate Side Effects,433,Logistic Regression
+Class 2: Mild + Moderate Side Effects,Class 3: Severe + Extremely Severe Side Effects,47,Logistic Regression
+Class 3: Severe + Extremely Severe Side Effects,Class 1: No Side Effects,2,Logistic Regression
+Class 3: Severe + Extremely Severe Side Effects,Class 2: Mild + Moderate Side Effects,64,Logistic Regression
+Class 3: Severe + Extremely Severe Side Effects,Class 3: Severe + Extremely Severe Side Effects,136,Logistic Regression
+Class 1: No Side Effects,Class 1: No Side Effects,141,Decision Tree
+Class 1: No Side Effects,Class 2: Mild + Moderate Side Effects,116,Decision Tree
+Class 1: No Side Effects,Class 3: Severe + Extremely Severe Side Effects,11,Decision Tree
+Class 2: Mild + Moderate Side Effects,Class 1: No Side Effects,83,Decision Tree
+Class 2: Mild + Moderate Side Effects,Class 2: Mild + Moderate Side Effects,435,Decision Tree
+Class 2: Mild + Moderate Side Effects,Class 3: Severe + Extremely Severe Side Effects,48,Decision Tree
+Class 3: Severe + Extremely Severe Side Effects,Class 1: No Side Effects,2,Decision Tree
+Class 3: Severe + Extremely Severe Side Effects,Class 2: Mild + Moderate Side Effects,62,Decision Tree
+Class 3: Severe + Extremely Severe Side Effects,Class 3: Severe + Extremely Severe Side Effects,138,Decision Tree
+Class 1: No Side Effects,Class 1: No Side Effects,144,Naive Bayes
+Class 1: No Side Effects,Class 2: Mild + Moderate Side Effects,109,Naive Bayes
+Class 1: No Side Effects,Class 3: Severe + Extremely Severe Side Effects,15,Naive Bayes
+Class 2: Mild + Moderate Side Effects,Class 1: No Side Effects,100,Naive Bayes
+Class 2: Mild + Moderate Side Effects,Class 2: Mild + Moderate Side Effects,389,Naive Bayes
+Class 2: Mild + Moderate Side Effects,Class 3: Severe + Extremely Severe Side Effects,77,Naive Bayes
+Class 3: Severe + Extremely Severe Side Effects,Class 1: No Side Effects,2,Naive Bayes
+Class 3: Severe + Extremely Severe Side Effects,Class 2: Mild + Moderate Side Effects,58,Naive Bayes
+Class 3: Severe + Extremely Severe Side Effects,Class 3: Severe + Extremely Severe Side Effects,142,Naive Bayes
+Class 1: No Side Effects,Class 1: No Side Effects,141,Random Forest
+Class 1: No Side Effects,Class 2: Mild + Moderate Side Effects,119,Random Forest
+Class 1: No Side Effects,Class 3: Severe + Extremely Severe Side Effects,8,Random Forest
+Class 2: Mild + Moderate Side Effects,Class 1: No Side Effects,81,Random Forest
+Class 2: Mild + Moderate Side Effects,Class 2: Mild + Moderate Side Effects,447,Random Forest
+Class 2: Mild + Moderate Side Effects,Class 3: Severe + Extremely Severe Side Effects,38,Random Forest
+Class 3: Severe + Extremely Severe Side Effects,Class 1: No Side Effects,3,Random Forest
+Class 3: Severe + Extremely Severe Side Effects,Class 2: Mild + Moderate Side Effects,70,Random Forest
+Class 3: Severe + Extremely Severe Side Effects,Class 3: Severe + Extremely Severe Side Effects,129,Random Forest

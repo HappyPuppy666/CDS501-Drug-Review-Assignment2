@@ -1,0 +1,2 @@
+Four-model evaluation recomputed from A/B's current GitHub predictions and C's executed RF predictions.
+A and B/C prepared train/test frames match by row and column values. All 1,036 actual labels match in order; probabilities valid and add to 1. RF record IDs match the original test sidecar. A/B prediction files do not carry IDs. The original RF sessionInfo.txt records prior R training execution. Updated aggregate scores and charts independently regenerated with Python analysis tools; updated R adapter was not runtime-tested here.

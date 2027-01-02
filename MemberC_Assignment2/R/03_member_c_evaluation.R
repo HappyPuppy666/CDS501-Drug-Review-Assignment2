@@ -2,12 +2,29 @@
 files <- c("Decision Tree" = file.path(repo, "outputs", "decision_tree_test_predictions.csv"),
            "Naive Bayes" = file.path(repo, "outputs", "naive_bayes_test_predictions.csv"),
            "Random Forest" = file.path(out, "rf_test_predictions.csv"),
-           "Logistic Regression" = file.path(repo, "outputs", "logistic_regression_test_predictions.csv"))
+           "Logistic Regression" = file.path(repo, "outputs", "Model_1_Logistic_Regression", "predictions.csv"))
 status <- data.frame(model = names(files), status = ifelse(file.exists(files),
                            "Available", "Pending predictions"))
 write_result(status, "model_status.csv")
 validate <- function(path) {
   d <- read.csv(path, check.names = FALSE, stringsAsFactors = FALSE)
+  # Member A exports different column names. Verify BOTH prepared frames before
+  # mapping prediction column names; prediction IDs are not present in A's CSV.
+  if (identical(basename(path), "predictions.csv")) {
+    a_dir <- dirname(path)
+    for (split in c("train", "test")) {
+      a <- read.csv(file.path(a_dir, paste0(split, "_data.csv")),
+                    check.names=FALSE, stringsAsFactors=FALSE)
+      b <- if (split == "train") train else test
+      stopifnot(nrow(a)==nrow(b), setequal(names(a), names(b)))
+      for (col in names(b))
+        stopifnot(identical(as.character(a[[col]]), as.character(b[[col]])))
+    }
+    expected <- c("Actual", "Predicted", make.names(classes))
+    stopifnot(identical(names(d), expected))
+    names(d) <- c("actual", "predicted", classes)
+    d$test_row <- seq_len(nrow(d))
+  }
   stopifnot(all(c("test_row", "actual", "predicted", classes) %in% names(d)),
             nrow(d) == nrow(test), !anyNA(d[, c("test_row","actual","predicted",classes)]),
             all(d$test_row == seq_len(nrow(test))),

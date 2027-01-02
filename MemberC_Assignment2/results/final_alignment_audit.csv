@@ -1,0 +1,8 @@
+check,result
+Training rows,3107
+Testing rows,1036
+A shared train frame,PASS
+A shared test frame,PASS
+A prediction label order,PASS
+All probability rows valid,PASS
+RF test IDs aligned,PASS
