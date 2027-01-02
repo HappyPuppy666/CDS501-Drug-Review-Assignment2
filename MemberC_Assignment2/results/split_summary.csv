@@ -1,0 +1,4 @@
+"class","train","test","total"
+"Class 1: No Side Effects",930,268,1198
+"Class 2: Mild + Moderate Side Effects",1633,566,2199
+"Class 3: Severe + Extremely Severe Side Effects",544,202,746
