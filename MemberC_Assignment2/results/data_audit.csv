@@ -1,0 +1,6 @@
+"check","value"
+"Train rows","3107"
+"Test rows","1036"
+"Missing raw condition","0"
+"Raw-to-CSV row match","PASS"
+"Test record IDs unique","PASS"
